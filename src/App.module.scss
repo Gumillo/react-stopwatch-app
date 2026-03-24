@@ -1,0 +1,46 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #2f3542;
+  color: #ffffff;
+  padding: 20px;
+}
+
+.panel {
+  width: min(560px, 100%);
+  text-align: center;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.button {
+  min-width: 86px;
+  border: 0;
+  border-radius: 6px;
+  padding: 12px 18px;
+  font-size: 24px;
+  font-weight: 700;
+  text-transform: uppercase;
+  background: #2ed573;
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease, filter 0.15s ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+  filter: brightness(0.96);
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
